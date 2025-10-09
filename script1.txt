@@ -1,0 +1,6 @@
+ls -la
+cd $HOME
+ls
+echo "Текущий пользователь: $USER"
+debug
+exit

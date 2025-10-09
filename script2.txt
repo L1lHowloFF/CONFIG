@@ -1,0 +1,7 @@
+cd /tmp
+ls -l
+cd $HOME/Documents
+debug
+ls
+echo "Путь VFS должен отображаться выше"
+exit
